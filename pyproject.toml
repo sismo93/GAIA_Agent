@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaiav3"
+version = "0.1.0"
+description = "Gaia V3 planning and execution pipeline"
+readme = "README.md"
+authors = [{name = "Gaia Team"}]
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "networkx>=3.1",
+    "python-dotenv>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gaiav3*"]

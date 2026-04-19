@@ -1,0 +1,34 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test results and temporary files
+test_results*.json
+tool_test_results_*.json
+*.tmp
+*.temp
+
+# Output directories
+output/
+results/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files (keep .env but ignore .env.local, .env.test, etc.)
+.env.local
+.env.test
+.env.production
+
+# Log files
+*.log
+logs/
